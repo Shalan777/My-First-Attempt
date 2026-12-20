@@ -79,7 +79,10 @@
     </head>
     <body class="body">
         <script>
-            alert("Hello everyone!I am a student of class 9 and a beginner to creation of websites.This website is made usng only three elements:HTML,CSS and JavaScript.I made it mainly all decorativee and interactive.Please Enjoy.");
+            if(sessionStorage.getItem("visited") != "yes"){
+                alert("Hello everyone!I am a student of class 9 and a beginner to creation of websites.This website is made usng only three elements:HTML,CSS and JavaScript.I made it mainly all decorativee and interactive.Please Enjoy.");
+                sessionStorage.setItem("visited","yes");
+            }
         </script>
         <h1 class="h1">Welcome to my Website</h1>
         <p><strong class="strong1">Name:</strong>Muhammad Shalan</p>
